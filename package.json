@@ -1,0 +1,20 @@
+{
+  "name": "stack-tetris",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "test:browser": "playwright test",
+    "test:production": "node tests/production-smoke.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "~1.66.1",
+    "typescript": "~7.1.2",
+    "vite": "~8.4.4"
+  },
+  "engines": { "node": ">=22.18.0" }
+}
